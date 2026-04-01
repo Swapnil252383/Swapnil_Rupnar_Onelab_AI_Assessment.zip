@@ -1,0 +1,242 @@
+{
+  "missingInBank": [
+    {
+      "id": "R1",
+      "type": "refund",
+      "amount": -50,
+      "currency": "USD",
+      "platform_event_date": "2026-03-31",
+      "original_transaction_id": "T_DOES_NOT_EXIST"
+    }
+  ],
+  "missingInPlatform": [],
+  "amountMismatch": [],
+  "duplicates": {
+    "inBank": [
+      {
+        "id": "T14",
+        "count": 2,
+        "rows": [
+          {
+            "id": "T14",
+            "amount": 10,
+            "currency": "USD",
+            "bank_post_date": "2026-03-31",
+            "batch_id": "B2026-03-31"
+          },
+          {
+            "id": "T14",
+            "amount": 10,
+            "currency": "USD",
+            "bank_post_date": "2026-03-31",
+            "batch_id": "B2026-03-31"
+          }
+        ]
+      }
+    ],
+    "inPlatform": []
+  },
+  "timingDifference": [
+    {
+      "transaction": {
+        "id": "T1",
+        "type": "payment",
+        "amount": 94.66,
+        "currency": "USD",
+        "platform_event_date": "2026-03-18"
+      },
+      "settlement": {
+        "id": "T1",
+        "amount": 94.66,
+        "currency": "USD",
+        "bank_post_date": "2026-03-20",
+        "batch_id": "B2026-03-20"
+      },
+      "diffDays": 2
+    },
+    {
+      "transaction": {
+        "id": "T2",
+        "type": "payment",
+        "amount": 39.96,
+        "currency": "USD",
+        "platform_event_date": "2026-03-20"
+      },
+      "settlement": {
+        "id": "T2",
+        "amount": 39.96,
+        "currency": "USD",
+        "bank_post_date": "2026-03-22",
+        "batch_id": "B2026-03-22"
+      },
+      "diffDays": 2
+    },
+    {
+      "transaction": {
+        "id": "T3",
+        "type": "payment",
+        "amount": 129.95,
+        "currency": "USD",
+        "platform_event_date": "2026-03-08"
+      },
+      "settlement": {
+        "id": "T3",
+        "amount": 129.95,
+        "currency": "USD",
+        "bank_post_date": "2026-03-10",
+        "batch_id": "B2026-03-10"
+      },
+      "diffDays": 2
+    },
+    {
+      "transaction": {
+        "id": "T4",
+        "type": "payment",
+        "amount": 54.98,
+        "currency": "USD",
+        "platform_event_date": "2026-03-14"
+      },
+      "settlement": {
+        "id": "T4",
+        "amount": 54.98,
+        "currency": "USD",
+        "bank_post_date": "2026-03-16",
+        "batch_id": "B2026-03-16"
+      },
+      "diffDays": 2
+    },
+    {
+      "transaction": {
+        "id": "T6",
+        "type": "payment",
+        "amount": 142.32,
+        "currency": "USD",
+        "platform_event_date": "2026-03-15"
+      },
+      "settlement": {
+        "id": "T6",
+        "amount": 142.32,
+        "currency": "USD",
+        "bank_post_date": "2026-03-17",
+        "batch_id": "B2026-03-17"
+      },
+      "diffDays": 2
+    },
+    {
+      "transaction": {
+        "id": "T7",
+        "type": "payment",
+        "amount": 99.16,
+        "currency": "USD",
+        "platform_event_date": "2026-03-01"
+      },
+      "settlement": {
+        "id": "T7",
+        "amount": 99.16,
+        "currency": "USD",
+        "bank_post_date": "2026-03-03",
+        "batch_id": "B2026-03-03"
+      },
+      "diffDays": 2
+    }
+  ],
+  "settledNextMonth": [
+    {
+      "transaction": {
+        "id": "T13",
+        "type": "payment",
+        "amount": 200,
+        "currency": "USD",
+        "platform_event_date": "2026-03-31"
+      },
+      "settlement": {
+        "id": "T13",
+        "amount": 200,
+        "currency": "USD",
+        "bank_post_date": "2026-04-01",
+        "batch_id": "B2026-04-01"
+      },
+      "transactionMonth": "2026-03",
+      "settlementMonth": "2026-04"
+    }
+  ],
+  "orphanRefunds": [
+    {
+      "id": "R1",
+      "type": "refund",
+      "amount": -50,
+      "currency": "USD",
+      "platform_event_date": "2026-03-31",
+      "original_transaction_id": "T_DOES_NOT_EXIST"
+    }
+  ],
+  "roundingResiduals": [
+    {
+      "kind": "sub-cent rounding accumulation",
+      "totalDelta": 0.015000000000002345,
+      "totalDelta_cents": 0.02,
+      "contributingCount": 3,
+      "contributingIds": [
+        "T14",
+        "T15",
+        "T16"
+      ],
+      "samples": [
+        {
+          "id": "T14",
+          "delta": 0.005000000000000782,
+          "transaction": {
+            "id": "T14",
+            "type": "payment",
+            "amount": 10.005,
+            "currency": "USD",
+            "platform_event_date": "2026-03-31"
+          },
+          "settlement": {
+            "id": "T14",
+            "amount": 10,
+            "currency": "USD",
+            "bank_post_date": "2026-03-31",
+            "batch_id": "B2026-03-31"
+          }
+        },
+        {
+          "id": "T15",
+          "delta": 0.005000000000000782,
+          "transaction": {
+            "id": "T15",
+            "type": "payment",
+            "amount": 10.005,
+            "currency": "USD",
+            "platform_event_date": "2026-03-31"
+          },
+          "settlement": {
+            "id": "T15",
+            "amount": 10,
+            "currency": "USD",
+            "bank_post_date": "2026-03-31",
+            "batch_id": "B2026-03-31"
+          }
+        },
+        {
+          "id": "T16",
+          "delta": 0.005000000000000782,
+          "transaction": {
+            "id": "T16",
+            "type": "payment",
+            "amount": 10.005,
+            "currency": "USD",
+            "platform_event_date": "2026-03-31"
+          },
+          "settlement": {
+            "id": "T16",
+            "amount": 10,
+            "currency": "USD",
+            "bank_post_date": "2026-03-31",
+            "batch_id": "B2026-03-31"
+          }
+        }
+      ]
+    }
+  ]
+}

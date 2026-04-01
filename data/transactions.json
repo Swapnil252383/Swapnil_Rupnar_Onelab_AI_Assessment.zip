@@ -1,0 +1,122 @@
+[
+  {
+    "id": "T1",
+    "type": "payment",
+    "amount": 94.66,
+    "currency": "USD",
+    "platform_event_date": "2026-03-18"
+  },
+  {
+    "id": "T2",
+    "type": "payment",
+    "amount": 39.96,
+    "currency": "USD",
+    "platform_event_date": "2026-03-20"
+  },
+  {
+    "id": "T3",
+    "type": "payment",
+    "amount": 129.95,
+    "currency": "USD",
+    "platform_event_date": "2026-03-08"
+  },
+  {
+    "id": "T4",
+    "type": "payment",
+    "amount": 54.98,
+    "currency": "USD",
+    "platform_event_date": "2026-03-14"
+  },
+  {
+    "id": "T5",
+    "type": "payment",
+    "amount": 66.4,
+    "currency": "USD",
+    "platform_event_date": "2026-03-22"
+  },
+  {
+    "id": "T6",
+    "type": "payment",
+    "amount": 142.32,
+    "currency": "USD",
+    "platform_event_date": "2026-03-15"
+  },
+  {
+    "id": "T7",
+    "type": "payment",
+    "amount": 99.16,
+    "currency": "USD",
+    "platform_event_date": "2026-03-01"
+  },
+  {
+    "id": "T8",
+    "type": "payment",
+    "amount": 123.46,
+    "currency": "USD",
+    "platform_event_date": "2026-03-02"
+  },
+  {
+    "id": "T9",
+    "type": "payment",
+    "amount": 17.36,
+    "currency": "USD",
+    "platform_event_date": "2026-03-08"
+  },
+  {
+    "id": "T10",
+    "type": "payment",
+    "amount": 111.07,
+    "currency": "USD",
+    "platform_event_date": "2026-03-23"
+  },
+  {
+    "id": "T11",
+    "type": "payment",
+    "amount": 173.54,
+    "currency": "USD",
+    "platform_event_date": "2026-03-06"
+  },
+  {
+    "id": "T12",
+    "type": "payment",
+    "amount": 68.89,
+    "currency": "USD",
+    "platform_event_date": "2026-03-24"
+  },
+  {
+    "id": "T13",
+    "type": "payment",
+    "amount": 200,
+    "currency": "USD",
+    "platform_event_date": "2026-03-31"
+  },
+  {
+    "id": "T14",
+    "type": "payment",
+    "amount": 10.005,
+    "currency": "USD",
+    "platform_event_date": "2026-03-31"
+  },
+  {
+    "id": "T15",
+    "type": "payment",
+    "amount": 10.005,
+    "currency": "USD",
+    "platform_event_date": "2026-03-31"
+  },
+  {
+    "id": "T16",
+    "type": "payment",
+    "amount": 10.005,
+    "currency": "USD",
+    "platform_event_date": "2026-03-31"
+  },
+  {
+    "id": "R1",
+    "type": "refund",
+    "amount": -50,
+    "currency": "USD",
+    "platform_event_date": "2026-03-31",
+    "original_transaction_id": "T_DOES_NOT_EXIST"
+  }
+]
